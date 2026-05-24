@@ -1,0 +1,42 @@
+/* ══════════════════════════════════════════
+   LOGIN
+══════════════════════════════════════════ */
+.ancho {
+    -fx-background-color: linear-gradient(to right, #7b78ff, #913cff, #d42ad3);
+    -fx-background-radius: 0 0 0 0;
+}
+
+.button {
+    -fx-background-color: blue;
+}
+
+/* ══════════════════════════════════════════
+   TARJETAS DE HABITACIÓN
+══════════════════════════════════════════ */
+
+/* Cabecera degradada de cada tarjeta */
+.abitacion {
+    -fx-background-color: linear-gradient(to right, #818CF8, #C026D3);
+    -fx-background-radius: 18 18 0 0;
+}
+
+/* Botón Reservar Ahora */
+.button1 {
+    -fx-background-color: #4338CA;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+}
+
+.button1:hover {
+    -fx-background-color: #3730A3;
+}
+
+/* ══════════════════════════════════════════
+   FILTRO ComboBox
+══════════════════════════════════════════ */
+.combo-box {
+    -fx-background-radius: 10;
+}

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefWidth="420.0" spacing="18.0"
+      style="-fx-background-color: white; -fx-padding: 25;"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="teoria.hotelmanager_arraylist.gestionhabitacionController">
+    <children>
+        <Label fx:id="lblTitulo" text="Nueva Habitacion"
+               style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #111827;"/>
+        <VBox spacing="6">
+            <children>
+                <Label text="Numero de habitacion" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtNumero" promptText="Ej: 303" prefHeight="38"/>
+            </children>
+        </VBox>
+        <VBox spacing="6">
+            <children>
+                <Label text="Tipo de habitacion" style="-fx-font-weight: bold;"/>
+                <ComboBox fx:id="cmbTipo" maxWidth="Infinity" prefHeight="38"/>
+            </children>
+        </VBox>
+        <HBox spacing="15">
+            <children>
+                <VBox spacing="6" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label text="Capacidad" style="-fx-font-weight: bold;"/>
+                        <TextField fx:id="txtCapacidad" promptText="Personas" prefHeight="38"/>
+                    </children>
+                </VBox>
+                <VBox spacing="6" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label text="Precio por noche" style="-fx-font-weight: bold;"/>
+                        <TextField fx:id="txtPrecio" promptText="Ej: 150" prefHeight="38"/>
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+        <VBox spacing="8">
+            <children>
+                <Label text="Servicios" style="-fx-font-weight: bold;"/>
+                <HBox spacing="20">
+                    <children>
+                        <CheckBox fx:id="chkWifi" text="WiFi"/>
+                        <CheckBox fx:id="chkTv" text="TV"/>
+                        <CheckBox fx:id="chkDesayuno" text="Desayuno"/>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+        <Label fx:id="lblError" text="" style="-fx-text-fill: red; -fx-font-size: 13px;"/>
+        <HBox spacing="10">
+            <children>
+                <Button maxWidth="Infinity" onAction="#cancelar" prefHeight="45"
+                        style="-fx-background-color: #e5e7eb; -fx-text-fill: #374151; -fx-font-weight: bold; -fx-background-radius: 10; -fx-cursor: hand;"
+                        text="Cancelar" HBox.hgrow="ALWAYS"/>
+                <Button fx:id="btnGuardar" maxWidth="Infinity" onAction="#guardar" prefHeight="45"
+                        style="-fx-background-color: #4f46e5; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 10; -fx-cursor: hand;"
+                        text="Guardar" HBox.hgrow="ALWAYS"/>
+            </children>
+        </HBox>
+    </children>
+</VBox>
